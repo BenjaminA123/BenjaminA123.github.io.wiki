@@ -1,9 +1,8 @@
-some people live for making presentations; others consider it their worse nightmare.  It could be five  people in a boardroom or 500 in the audience, but if you are the presenter the spotlight is on you. You'll either be the hero or the goat.
-No need to panic. Here are five ways to help make your presentation astounding and enjoy the opportunity to bask in the limelight.
+     Some people live for making presentations; others consider it their worse nightmare.  I can honestly relate to that.  It could be five  people in a boardroom or 500 in the audience, but if you are the presenter the spotlight is on you. You'll either be the hero or the goat.   But if you use this website then there will be no need to panic. Here are five ways to help make your presentation Amazing.
 
 1. Give it Focus
 
-No one is impressed by a presentation that rambles. Rambling happens when the speaker is both self-indulgent and unorganized. Your purpose and prose must be specifically directed to interests of your listeners or they will mentally shut you down. Even if you hit upon a topic of interest, you will lose them quickly if they can't follow the logic of your ideas. Outline the structure of your presentation in a way that people can follow easily. Research your audience to make sure the topic is truly of interest. Promoting the benefits of beef at a vegetarian conference will likely empty your venue no matter how strong your passion for steak.
+No one likes a presentation that rambles. Rambling happens when the speaker is both self-indulgent and not organized. Your purpose and prose must be specifically directed to interests of your listeners or they will mentally shut you down. Even if you hit upon a topic of interest, you will lose them quickly if they can't follow the logic of your ideas. Outline the structure of your presentation in a way that people can follow easily. Research your audience to make sure the topic is truly of interest. Promoting the benefits of beef at a vegetarian conference will likely empty your venue no matter how strong your passion for steak.
 
 2. Tell Compelling Stories
 
